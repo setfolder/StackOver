@@ -1676,7 +1676,7 @@ footer {
 
 
 
-/* ========================================================================================= */
+/* =============================================================== */
 
 
 
@@ -1687,6 +1687,11 @@ footer {
 @media screen and (max-width:767px) {  /* Smartphone */
 
 .Desk {display:none;} .SmartB {display:block;} .SmartF {display: flex;}
+
+html, body {
+    min-width: 100vw;
+    overflow-x: hidden;
+}
 
 .headerCenter {
   width: 100%;
